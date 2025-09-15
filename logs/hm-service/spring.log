@@ -1,0 +1,81 @@
+13:30:32:304  INFO 31716 --- [main] com.hmall.HMallApplication               : Starting HMallApplication using Java 17.0.10 on LAPTOP-BKT1SPN8 with PID 31716 (D:\WebCode\hmall\hm-service\target\classes started by yeyvj in D:\WebCode\hmall)
+13:30:32:306 DEBUG 31716 --- [main] com.hmall.HMallApplication               : Running with Spring Boot v2.7.12, Spring v5.3.27
+13:30:32:306  INFO 31716 --- [main] com.hmall.HMallApplication               : The following 1 profile is active: "local"
+13:30:32:792  INFO 31716 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+13:30:32:793  INFO 31716 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+13:30:32:820  INFO 31716 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+13:30:33:187  INFO 31716 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+13:30:33:192  INFO 31716 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+13:30:33:192  INFO 31716 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+13:30:33:302  INFO 31716 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+13:30:33:302  INFO 31716 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 966 ms
+13:30:34:327  INFO 31716 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+13:30:34:578  INFO 31716 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+13:30:34:578  INFO 31716 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+13:30:34:581  INFO 31716 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+13:30:34:606  INFO 31716 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+13:30:34:727  INFO 31716 --- [main] com.hmall.HMallApplication               : Started HMallApplication in 2.664 seconds (JVM running for 3.202)
+13:30:43:475  INFO 31716 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+13:30:43:476  INFO 31716 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+13:30:43:476  INFO 31716 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+16:11:05:905  INFO 6452 --- [main] com.hmall.item.ItemApplication           : Starting ItemApplication using Java 17.0.10 on LAPTOP-BKT1SPN8 with PID 6452 (D:\WebCode\hmall\item-service\target\classes started by yeyvj in D:\WebCode\hmall)
+16:11:05:907 DEBUG 6452 --- [main] com.hmall.item.ItemApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+16:11:05:907  INFO 6452 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
+16:11:06:802  INFO 6452 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+16:11:06:808  INFO 6452 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+16:11:06:808  INFO 6452 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+16:11:06:921  INFO 6452 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+16:11:06:921  INFO 6452 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 967 ms
+16:11:07:580  INFO 6452 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+16:11:07:644  INFO 6452 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+16:11:07:646  INFO 6452 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+16:11:07:647  INFO 6452 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+16:11:07:669  INFO 6452 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+16:11:07:766  INFO 6452 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 2.18 seconds (JVM running for 2.713)
+16:12:01:838  INFO 6452 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:12:01:839  INFO 6452 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+16:12:01:839  INFO 6452 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+16:19:25:590  INFO 29432 --- [main] com.hmall.item.ItemApplication           : Starting ItemApplication using Java 17.0.10 on LAPTOP-BKT1SPN8 with PID 29432 (D:\WebCode\hmall\item-service\target\classes started by yeyvj in D:\WebCode\hmall)
+16:19:25:592 DEBUG 29432 --- [main] com.hmall.item.ItemApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+16:19:25:592  INFO 29432 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
+16:19:26:892  INFO 29432 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+16:19:26:902  INFO 29432 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+16:19:26:902  INFO 29432 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+16:19:27:180  INFO 29432 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+16:19:27:180  INFO 29432 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1545 ms
+16:19:28:503  INFO 29432 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+16:19:28:564  INFO 29432 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+16:19:28:565  INFO 29432 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+16:19:28:566  INFO 29432 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+16:19:28:586  INFO 29432 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+16:19:28:680  INFO 29432 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 3.434 seconds (JVM running for 4.029)
+16:19:57:937  INFO 29432 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:19:57:942  INFO 29432 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+16:19:57:945  INFO 29432 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+16:23:43:455  INFO 29432 --- [http-nio-8081-exec-10] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+16:23:44:172  INFO 29432 --- [http-nio-8081-exec-10] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+16:23:44:188 DEBUG 29432 --- [http-nio-8081-exec-10] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item
+16:23:44:256 DEBUG 29432 --- [http-nio-8081-exec-10] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 
+16:23:44:315 DEBUG 29432 --- [http-nio-8081-exec-10] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
+16:23:44:341 DEBUG 29432 --- [http-nio-8081-exec-10] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item ORDER BY update_time DESC LIMIT ?,?
+16:23:44:343 DEBUG 29432 --- [http-nio-8081-exec-10] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 10(Long), 5(Long)
+16:23:44:360 DEBUG 29432 --- [http-nio-8081-exec-10] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 5
+16:24:40:162  INFO 29432 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+16:24:40:174  INFO 29432 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+17:07:28:710  INFO 29744 --- [main] com.hmall.HMallApplication               : Starting HMallApplication using Java 17.0.10 on LAPTOP-BKT1SPN8 with PID 29744 (D:\WebCode\hmall\hm-service\target\classes started by yeyvj in D:\WebCode\hmall)
+17:07:28:712 DEBUG 29744 --- [main] com.hmall.HMallApplication               : Running with Spring Boot v2.7.12, Spring v5.3.27
+17:07:28:713  INFO 29744 --- [main] com.hmall.HMallApplication               : The following 1 profile is active: "local"
+17:07:29:370  INFO 29744 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+17:07:29:372  INFO 29744 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+17:07:29:401  INFO 29744 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+17:07:29:886  INFO 29744 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+17:07:29:892  INFO 29744 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+17:07:29:892  INFO 29744 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+17:07:30:033  INFO 29744 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+17:07:30:034  INFO 29744 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1280 ms
+17:07:31:251  INFO 29744 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+17:07:31:907  INFO 29744 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+17:07:31:907  INFO 29744 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+17:07:31:910  INFO 29744 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+17:07:31:978  INFO 29744 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+17:07:32:302  INFO 29744 --- [main] com.hmall.HMallApplication               : Started HMallApplication in 3.904 seconds (JVM running for 4.536)
